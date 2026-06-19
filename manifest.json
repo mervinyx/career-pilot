@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Boss直聘 投递助手",
+  "version": "1.0",
+  "description": "在 Boss直聘 职位列表页半自动点击「立即沟通」并发送打招呼语，带随机延时与数量上限。",
+  "content_scripts": [
+    {
+      "matches": ["https://www.zhipin.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
